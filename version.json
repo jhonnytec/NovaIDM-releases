@@ -15,5 +15,16 @@
                                              }
                               },
                     "notes":  "Atualização pelo próprio app: aviso de versão nova e botão Atualizar."
+                },
+    "windows":  {
+                    "version":  "1.0.13",
+                    "files":  {
+                                  "x64":  {
+                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.13/NovaIDM-Setup-1.0.13.exe",
+                                              "sha256":  "9220f262e6eb703d0ad1ebccf8bea4b8050202f88f9768a32ed7c0755220fd8e",
+                                              "size":  163615079
+                                          }
+                              },
+                    "notes":  "Atualização pelo próprio app e botão Verificar atualizações no Sobre."
                 }
 }
