@@ -1,15 +1,4 @@
 {
-    "windows":  {
-                    "version":  "1.0.13",
-                    "files":  {
-                                  "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.13/NovaIDM-Setup-1.0.13.exe",
-                                              "sha256":  "9220f262e6eb703d0ad1ebccf8bea4b8050202f88f9768a32ed7c0755220fd8e",
-                                              "size":  163615079
-                                          }
-                              },
-                    "notes":  "Atualização pelo próprio app e botão Verificar atualizações no Sobre."
-                },
     "android":  {
                     "version":  "0.4.14",
                     "versionCode":  18,
@@ -26,5 +15,16 @@
                                              }
                               },
                     "notes":  "Corrige a leitura do aviso de versão nova no Android e abre o Sobre (Verificar atualizações) tocando na marca."
+                },
+    "windows":  {
+                    "version":  "1.0.14",
+                    "files":  {
+                                  "x64":  {
+                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.14/NovaIDM-Setup-1.0.14.exe",
+                                              "sha256":  "c039744bb82e7e6beaa250fb16fcdb8b9b0cc4bf96d542d24e60ff785f437c6c",
+                                              "size":  163600064
+                                          }
+                              },
+                    "notes":  "Versão de teste da atualização pelo app."
                 }
 }
