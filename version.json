@@ -1,15 +1,4 @@
 {
-    "windows":  {
-                    "version":  "1.0.14",
-                    "files":  {
-                                  "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.14/NovaIDM-Setup-1.0.14.exe",
-                                              "sha256":  "c039744bb82e7e6beaa250fb16fcdb8b9b0cc4bf96d542d24e60ff785f437c6c",
-                                              "size":  163600064
-                                          }
-                              },
-                    "notes":  "Versão de teste da atualização pelo app."
-                },
     "android":  {
                     "version":  "0.4.15",
                     "versionCode":  19,
@@ -26,5 +15,16 @@
                                              }
                               },
                     "notes":  "Versão de teste da atualização pelo app."
+                },
+    "windows":  {
+                    "version":  "1.0.15",
+                    "files":  {
+                                  "x64":  {
+                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.15/NovaIDM-Setup-1.0.15.exe",
+                                              "sha256":  "094df7c99ba62bd29030a6cafccb87f122f35381520659564168f8ef6a8f7176",
+                                              "size":  163613941
+                                          }
+                              },
+                    "notes":  "Sobre no menu lateral; confere a cada 30 s (teste)."
                 }
 }
