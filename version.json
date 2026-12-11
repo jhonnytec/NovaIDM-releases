@@ -1,0 +1,19 @@
+{
+    "android":  {
+                    "version":  "0.4.11",
+                    "versionCode":  15,
+                    "files":  {
+                                  "arm64":  {
+                                                "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.11/NovaIDM-0.4.11-A.apk",
+                                                "sha256":  "aa5d0ffbb3dd727c87c7b55d5d7b0bb2f69a1374c7aba408017d74113f6a2bfd",
+                                                "size":  85412262
+                                            },
+                                  "x86_64":  {
+                                                 "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.11/NovaIDM-0.4.11-B.apk",
+                                                 "sha256":  "24b8529d1ccaaed2922e900b6588ee27e9675bb44f4d15e8b71ec5eae4eab670",
+                                                 "size":  90228747
+                                             }
+                              },
+                    "notes":  "Atualização pelo próprio app: aviso de versão nova e botão Atualizar."
+                }
+}
