@@ -1,21 +1,4 @@
 {
-    "android":  {
-                    "version":  "0.4.14",
-                    "versionCode":  18,
-                    "files":  {
-                                  "arm64":  {
-                                                "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.14/NovaIDM-0.4.14-A.apk",
-                                                "sha256":  "0e7e97efcf3dd4815a2df4543750f8f487dc2bf5c61242d4e71631090979716f",
-                                                "size":  85420454
-                                            },
-                                  "x86_64":  {
-                                                 "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.14/NovaIDM-0.4.14-B.apk",
-                                                 "sha256":  "913fcfac3cc71362272018bd97f593bf26969efaa4a3faaf53c5ac81477db433",
-                                                 "size":  90236939
-                                             }
-                              },
-                    "notes":  "Corrige a leitura do aviso de versão nova no Android e abre o Sobre (Verificar atualizações) tocando na marca."
-                },
     "windows":  {
                     "version":  "1.0.14",
                     "files":  {
@@ -24,6 +7,23 @@
                                               "sha256":  "c039744bb82e7e6beaa250fb16fcdb8b9b0cc4bf96d542d24e60ff785f437c6c",
                                               "size":  163600064
                                           }
+                              },
+                    "notes":  "Versão de teste da atualização pelo app."
+                },
+    "android":  {
+                    "version":  "0.4.15",
+                    "versionCode":  19,
+                    "files":  {
+                                  "arm64":  {
+                                                "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.15/NovaIDM-0.4.15-A.apk",
+                                                "sha256":  "4d0bae411750d6a22c3f7c9295089000515f6509fcea37d3ab133d917b4abc97",
+                                                "size":  85420454
+                                            },
+                                  "x86_64":  {
+                                                 "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.15/NovaIDM-0.4.15-B.apk",
+                                                 "sha256":  "593b9af517dca36ffc2f018476b8ee6fcc784987aa259db9ef5938d59bb547d6",
+                                                 "size":  90236939
+                                             }
                               },
                     "notes":  "Versão de teste da atualização pelo app."
                 }
