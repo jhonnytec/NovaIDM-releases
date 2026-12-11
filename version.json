@@ -1,21 +1,4 @@
 {
-    "android":  {
-                    "version":  "0.4.15",
-                    "versionCode":  19,
-                    "files":  {
-                                  "arm64":  {
-                                                "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.15/NovaIDM-0.4.15-A.apk",
-                                                "sha256":  "4d0bae411750d6a22c3f7c9295089000515f6509fcea37d3ab133d917b4abc97",
-                                                "size":  85420454
-                                            },
-                                  "x86_64":  {
-                                                 "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.15/NovaIDM-0.4.15-B.apk",
-                                                 "sha256":  "593b9af517dca36ffc2f018476b8ee6fcc784987aa259db9ef5938d59bb547d6",
-                                                 "size":  90236939
-                                             }
-                              },
-                    "notes":  "Versão de teste da atualização pelo app."
-                },
     "windows":  {
                     "version":  "1.0.15",
                     "files":  {
@@ -26,5 +9,22 @@
                                           }
                               },
                     "notes":  "Sobre no menu lateral; confere a cada 30 s (teste)."
+                },
+    "android":  {
+                    "version":  "0.4.16",
+                    "versionCode":  20,
+                    "files":  {
+                                  "arm64":  {
+                                                "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.16/NovaIDM-0.4.16-A.apk",
+                                                "sha256":  "2ce86637b25997cffc8eba4c89ff3fae5d74acced5acc42523836c75a6d214a1",
+                                                "size":  85420454
+                                            },
+                                  "x86_64":  {
+                                                 "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.16/NovaIDM-0.4.16-B.apk",
+                                                 "sha256":  "48d76e1127eeb29f0cb695f99ef3ca8c19be8fa08632354af3079fd7fc077068",
+                                                 "size":  90236939
+                                             }
+                              },
+                    "notes":  "Sobre no menu; menu sem o aviso por baixo; confere a cada 30 s (teste)."
                 }
 }
