@@ -1,21 +1,4 @@
 {
-    "android":  {
-                    "version":  "0.4.17",
-                    "versionCode":  21,
-                    "files":  {
-                                  "arm64":  {
-                                                "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.17/NovaIDM-0.4.17-A.apk",
-                                                "sha256":  "05f3a1135ee1bf28ccd8efc3b2f6d1ece3230da4383525c733b11b3b49170bf0",
-                                                "size":  85420454
-                                            },
-                                  "x86_64":  {
-                                                 "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.17/NovaIDM-0.4.17-B.apk",
-                                                 "sha256":  "5bc87a8fce927ee6c5b507aa53214db2ab52dc85c7c7fde40602289447036e6a",
-                                                 "size":  90236939
-                                             }
-                              },
-                    "notes":  "Versão de teste: deve aparecer com o app aberto."
-                },
     "windows":  {
                     "version":  "1.0.17",
                     "files":  {
@@ -24,6 +7,23 @@
                                               "sha256":  "b0684fb1ae241b34823c887618de467c2801cb097d0ae44ea8a52989b25d820c",
                                               "size":  163604190
                                           }
+                              },
+                    "notes":  "Lista de canais .m3u/.m3u8 (IPTV) agora baixa como arquivo, em vez de dar erro de transmissão ao vivo."
+                },
+    "android":  {
+                    "version":  "0.4.18",
+                    "versionCode":  22,
+                    "files":  {
+                                  "arm64":  {
+                                                "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.18/NovaIDM-0.4.18-A.apk",
+                                                "sha256":  "9853be03686bb9741aea053eeccc18466c66357f3705be56e8fe287bf3c1f5f1",
+                                                "size":  85424550
+                                            },
+                                  "x86_64":  {
+                                                 "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.18/NovaIDM-0.4.18-B.apk",
+                                                 "sha256":  "0f57c93c91918d51862b255b7bc77d0db5ce0f6dd4d41389aa575c70ecef296a",
+                                                 "size":  90241035
+                                             }
                               },
                     "notes":  "Lista de canais .m3u/.m3u8 (IPTV) agora baixa como arquivo, em vez de dar erro de transmissão ao vivo."
                 }
