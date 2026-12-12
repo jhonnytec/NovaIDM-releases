@@ -1,15 +1,4 @@
 {
-    "windows":  {
-                    "version":  "1.0.16",
-                    "files":  {
-                                  "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.16/NovaIDM-Setup-1.0.16.exe",
-                                              "sha256":  "b7b6745ae8fb173c5d985fdb2ca1c4da0e9507fa35ea329809af091b73bbf323",
-                                              "size":  163610713
-                                          }
-                              },
-                    "notes":  "Versão de teste: deve aparecer com o app aberto."
-                },
     "android":  {
                     "version":  "0.4.17",
                     "versionCode":  21,
@@ -26,5 +15,16 @@
                                              }
                               },
                     "notes":  "Versão de teste: deve aparecer com o app aberto."
+                },
+    "windows":  {
+                    "version":  "1.0.17",
+                    "files":  {
+                                  "x64":  {
+                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.17/NovaIDM-Setup-1.0.17.exe",
+                                              "sha256":  "b0684fb1ae241b34823c887618de467c2801cb097d0ae44ea8a52989b25d820c",
+                                              "size":  163604190
+                                          }
+                              },
+                    "notes":  "Lista de canais .m3u/.m3u8 (IPTV) agora baixa como arquivo, em vez de dar erro de transmissão ao vivo."
                 }
 }
