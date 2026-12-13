@@ -1,15 +1,4 @@
 {
-    "windows":  {
-                    "version":  "1.0.17",
-                    "files":  {
-                                  "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.17/NovaIDM-Setup-1.0.17.exe",
-                                              "sha256":  "b0684fb1ae241b34823c887618de467c2801cb097d0ae44ea8a52989b25d820c",
-                                              "size":  163604190
-                                          }
-                              },
-                    "notes":  "Lista de canais .m3u/.m3u8 (IPTV) agora baixa como arquivo, em vez de dar erro de transmissão ao vivo."
-                },
     "android":  {
                     "version":  "0.4.18",
                     "versionCode":  22,
@@ -26,5 +15,16 @@
                                              }
                               },
                     "notes":  "Lista de canais .m3u/.m3u8 (IPTV) agora baixa como arquivo, em vez de dar erro de transmissão ao vivo."
+                },
+    "windows":  {
+                    "version":  "1.0.18",
+                    "files":  {
+                                  "x64":  {
+                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.18/NovaIDM-Setup-1.0.18.exe",
+                                              "sha256":  "137d71dafb8ad2cae21defe75fa7cf551736292d37af392b42269b541f670a8b",
+                                              "size":  163612196
+                                          }
+                              },
+                    "notes":  "YouTube: quando pedir para confirmar que não é robô, o app tenta de novo sozinho e explica em português."
                 }
 }
