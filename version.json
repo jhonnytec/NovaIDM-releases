@@ -1,21 +1,4 @@
 {
-    "android":  {
-                    "version":  "0.4.20",
-                    "versionCode":  24,
-                    "files":  {
-                                  "arm64":  {
-                                                "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.20/NovaIDM-0.4.20-A.apk",
-                                                "sha256":  "854d9c98d17733d9f97e01b6c42c564a0a063af93171b1749f87b2f8b574f125",
-                                                "size":  85432742
-                                            },
-                                  "x86_64":  {
-                                                 "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.20/NovaIDM-0.4.20-B.apk",
-                                                 "sha256":  "dc733eaeb1aa1ae3ac46aeebb97a2180d79f33d7bf50a92f53c59c7db309bf04",
-                                                 "size":  90253323
-                                             }
-                              },
-                    "notes":  "Novo no Conversor: Figurinha com som (até 5 s), para criar figurinha com som no WhatsApp. E um aviso de novidade aparece depois de atualizar."
-                },
     "windows":  {
                     "version":  "1.0.20",
                     "files":  {
@@ -24,6 +7,23 @@
                                               "sha256":  "68d57693a7e16436eb716ca4d2acb22f5b33dc03ce9bf261b93b35c98885431b",
                                               "size":  163615781
                                           }
+                              },
+                    "notes":  "Figurinha com som: agora dá para ouvir o trecho antes de converter (botão Ouvir trecho)."
+                },
+    "android":  {
+                    "version":  "0.4.21",
+                    "versionCode":  25,
+                    "files":  {
+                                  "arm64":  {
+                                                "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.21/NovaIDM-0.4.21-A.apk",
+                                                "sha256":  "faaa04780d499e17a4b1dc39aeb810b82900b69b3b6c4f47e37ff41b1219a1a1",
+                                                "size":  85440934
+                                            },
+                                  "x86_64":  {
+                                                 "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.21/NovaIDM-0.4.21-B.apk",
+                                                 "sha256":  "fb04e48b739f686a13ca18fb1f8c5aa0cd2f8cee56b5044e3c687cdedee71990",
+                                                 "size":  90257419
+                                             }
                               },
                     "notes":  "Figurinha com som: agora dá para ouvir o trecho antes de converter (botão Ouvir trecho)."
                 }
