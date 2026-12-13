@@ -1,21 +1,4 @@
 {
-    "android":  {
-                    "version":  "0.4.19",
-                    "versionCode":  23,
-                    "files":  {
-                                  "arm64":  {
-                                                "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.19/NovaIDM-0.4.19-A.apk",
-                                                "sha256":  "23e89fd7bd24c58b276be2364543424bf2a9c057af25b37246734009542dd496",
-                                                "size":  85424550
-                                            },
-                                  "x86_64":  {
-                                                 "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.19/NovaIDM-0.4.19-B.apk",
-                                                 "sha256":  "cc52f839424d1999277f39de47674ef36e4e2ffb8d3399e62e11598c6c3b1d97",
-                                                 "size":  90241035
-                                             }
-                              },
-                    "notes":  "YouTube: quando pedir para confirmar que não é robô, o app tenta de novo sozinho e explica em português."
-                },
     "windows":  {
                     "version":  "1.0.19",
                     "files":  {
@@ -24,6 +7,23 @@
                                               "sha256":  "1cc6d8e80017bb53f902280664d807f5d19248a7547d03dde1aec09726ceda2b",
                                               "size":  163613514
                                           }
+                              },
+                    "notes":  "Novo no Conversor: Figurinha com som (até 5 s), para criar figurinha com som no WhatsApp. E um aviso de novidade aparece depois de atualizar."
+                },
+    "android":  {
+                    "version":  "0.4.20",
+                    "versionCode":  24,
+                    "files":  {
+                                  "arm64":  {
+                                                "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.20/NovaIDM-0.4.20-A.apk",
+                                                "sha256":  "854d9c98d17733d9f97e01b6c42c564a0a063af93171b1749f87b2f8b574f125",
+                                                "size":  85432742
+                                            },
+                                  "x86_64":  {
+                                                 "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.20/NovaIDM-0.4.20-B.apk",
+                                                 "sha256":  "dc733eaeb1aa1ae3ac46aeebb97a2180d79f33d7bf50a92f53c59c7db309bf04",
+                                                 "size":  90253323
+                                             }
                               },
                     "notes":  "Novo no Conversor: Figurinha com som (até 5 s), para criar figurinha com som no WhatsApp. E um aviso de novidade aparece depois de atualizar."
                 }
