@@ -1,21 +1,4 @@
 {
-    "android":  {
-                    "version":  "0.4.18",
-                    "versionCode":  22,
-                    "files":  {
-                                  "arm64":  {
-                                                "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.18/NovaIDM-0.4.18-A.apk",
-                                                "sha256":  "9853be03686bb9741aea053eeccc18466c66357f3705be56e8fe287bf3c1f5f1",
-                                                "size":  85424550
-                                            },
-                                  "x86_64":  {
-                                                 "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.18/NovaIDM-0.4.18-B.apk",
-                                                 "sha256":  "0f57c93c91918d51862b255b7bc77d0db5ce0f6dd4d41389aa575c70ecef296a",
-                                                 "size":  90241035
-                                             }
-                              },
-                    "notes":  "Lista de canais .m3u/.m3u8 (IPTV) agora baixa como arquivo, em vez de dar erro de transmissão ao vivo."
-                },
     "windows":  {
                     "version":  "1.0.18",
                     "files":  {
@@ -24,6 +7,23 @@
                                               "sha256":  "137d71dafb8ad2cae21defe75fa7cf551736292d37af392b42269b541f670a8b",
                                               "size":  163612196
                                           }
+                              },
+                    "notes":  "YouTube: quando pedir para confirmar que não é robô, o app tenta de novo sozinho e explica em português."
+                },
+    "android":  {
+                    "version":  "0.4.19",
+                    "versionCode":  23,
+                    "files":  {
+                                  "arm64":  {
+                                                "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.19/NovaIDM-0.4.19-A.apk",
+                                                "sha256":  "23e89fd7bd24c58b276be2364543424bf2a9c057af25b37246734009542dd496",
+                                                "size":  85424550
+                                            },
+                                  "x86_64":  {
+                                                 "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.19/NovaIDM-0.4.19-B.apk",
+                                                 "sha256":  "cc52f839424d1999277f39de47674ef36e4e2ffb8d3399e62e11598c6c3b1d97",
+                                                 "size":  90241035
+                                             }
                               },
                     "notes":  "YouTube: quando pedir para confirmar que não é robô, o app tenta de novo sozinho e explica em português."
                 }
