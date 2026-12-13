@@ -1,15 +1,4 @@
 {
-    "windows":  {
-                    "version":  "1.0.19",
-                    "files":  {
-                                  "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.19/NovaIDM-Setup-1.0.19.exe",
-                                              "sha256":  "1cc6d8e80017bb53f902280664d807f5d19248a7547d03dde1aec09726ceda2b",
-                                              "size":  163613514
-                                          }
-                              },
-                    "notes":  "Novo no Conversor: Figurinha com som (até 5 s), para criar figurinha com som no WhatsApp. E um aviso de novidade aparece depois de atualizar."
-                },
     "android":  {
                     "version":  "0.4.20",
                     "versionCode":  24,
@@ -26,5 +15,16 @@
                                              }
                               },
                     "notes":  "Novo no Conversor: Figurinha com som (até 5 s), para criar figurinha com som no WhatsApp. E um aviso de novidade aparece depois de atualizar."
+                },
+    "windows":  {
+                    "version":  "1.0.20",
+                    "files":  {
+                                  "x64":  {
+                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.20/NovaIDM-Setup-1.0.20.exe",
+                                              "sha256":  "68d57693a7e16436eb716ca4d2acb22f5b33dc03ce9bf261b93b35c98885431b",
+                                              "size":  163615781
+                                          }
+                              },
+                    "notes":  "Figurinha com som: agora dá para ouvir o trecho antes de converter (botão Ouvir trecho)."
                 }
 }
