@@ -1,21 +1,4 @@
 {
-    "android":  {
-                    "version":  "0.4.21",
-                    "versionCode":  25,
-                    "files":  {
-                                  "arm64":  {
-                                                "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.21/NovaIDM-0.4.21-A.apk",
-                                                "sha256":  "faaa04780d499e17a4b1dc39aeb810b82900b69b3b6c4f47e37ff41b1219a1a1",
-                                                "size":  85440934
-                                            },
-                                  "x86_64":  {
-                                                 "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.21/NovaIDM-0.4.21-B.apk",
-                                                 "sha256":  "fb04e48b739f686a13ca18fb1f8c5aa0cd2f8cee56b5044e3c687cdedee71990",
-                                                 "size":  90257419
-                                             }
-                              },
-                    "notes":  "Figurinha com som: agora dá para ouvir o trecho antes de converter (botão Ouvir trecho)."
-                },
     "windows":  {
                     "version":  "1.0.21",
                     "files":  {
@@ -24,6 +7,23 @@
                                               "sha256":  "c09b3b6ba894de9adc759a7b1b0b0aba8856abb58512baf0b0333c47a04243c7",
                                               "size":  163608209
                                           }
+                              },
+                    "notes":  "Figurinha com som agora vai até 10 s."
+                },
+    "android":  {
+                    "version":  "0.4.22",
+                    "versionCode":  26,
+                    "files":  {
+                                  "arm64":  {
+                                                "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.22/NovaIDM-0.4.22-A.apk",
+                                                "sha256":  "b40f089c1f4e7eb1b3fe7fc4b53b425044de3fce9a5015f43241682dac67f2fd",
+                                                "size":  85440934
+                                            },
+                                  "x86_64":  {
+                                                 "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.22/NovaIDM-0.4.22-B.apk",
+                                                 "sha256":  "f8d8aad1698018be526613b1d2f8c1e0f97c3f2e71b12c7461b2c2b7030f7036",
+                                                 "size":  90257419
+                                             }
                               },
                     "notes":  "Figurinha com som agora vai até 10 s."
                 }
