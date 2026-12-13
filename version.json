@@ -1,15 +1,4 @@
 {
-    "windows":  {
-                    "version":  "1.0.20",
-                    "files":  {
-                                  "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.20/NovaIDM-Setup-1.0.20.exe",
-                                              "sha256":  "68d57693a7e16436eb716ca4d2acb22f5b33dc03ce9bf261b93b35c98885431b",
-                                              "size":  163615781
-                                          }
-                              },
-                    "notes":  "Figurinha com som: agora dá para ouvir o trecho antes de converter (botão Ouvir trecho)."
-                },
     "android":  {
                     "version":  "0.4.21",
                     "versionCode":  25,
@@ -26,5 +15,16 @@
                                              }
                               },
                     "notes":  "Figurinha com som: agora dá para ouvir o trecho antes de converter (botão Ouvir trecho)."
+                },
+    "windows":  {
+                    "version":  "1.0.21",
+                    "files":  {
+                                  "x64":  {
+                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.21/NovaIDM-Setup-1.0.21.exe",
+                                              "sha256":  "c09b3b6ba894de9adc759a7b1b0b0aba8856abb58512baf0b0333c47a04243c7",
+                                              "size":  163608209
+                                          }
+                              },
+                    "notes":  "Figurinha com som agora vai até 10 s."
                 }
 }
