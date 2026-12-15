@@ -1,15 +1,4 @@
 {
-    "windows":  {
-                    "version":  "1.0.21",
-                    "files":  {
-                                  "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.21/NovaIDM-Setup-1.0.21.exe",
-                                              "sha256":  "c09b3b6ba894de9adc759a7b1b0b0aba8856abb58512baf0b0333c47a04243c7",
-                                              "size":  163608209
-                                          }
-                              },
-                    "notes":  "Figurinha com som agora vai até 10 s."
-                },
     "android":  {
                     "version":  "0.4.22",
                     "versionCode":  26,
@@ -26,5 +15,16 @@
                                              }
                               },
                     "notes":  "Figurinha com som agora vai até 10 s."
+                },
+    "windows":  {
+                    "version":  "1.0.22",
+                    "files":  {
+                                  "x64":  {
+                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.22/NovaIDM-Setup-1.0.22.exe",
+                                              "sha256":  "a695081f6072c2cb7a1acfe0147df0939faa748d95dfcdc7b63e69c76a1bcd99",
+                                              "size":  163615235
+                                          }
+                              },
+                    "notes":  "Link de compartilhar do Instagram (instagram.com/share/...) agora baixa o vídeo."
                 }
 }
