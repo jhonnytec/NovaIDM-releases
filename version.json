@@ -1,15 +1,4 @@
 {
-    "windows":  {
-                    "version":  "1.0.22",
-                    "files":  {
-                                  "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.22/NovaIDM-Setup-1.0.22.exe",
-                                              "sha256":  "a695081f6072c2cb7a1acfe0147df0939faa748d95dfcdc7b63e69c76a1bcd99",
-                                              "size":  163615235
-                                          }
-                              },
-                    "notes":  "Link de compartilhar do Instagram (instagram.com/share/...) agora baixa o vídeo."
-                },
     "android":  {
                     "version":  "0.4.23",
                     "versionCode":  27,
@@ -26,5 +15,16 @@
                                              }
                               },
                     "notes":  "Link de compartilhar do Instagram (instagram.com/share/...) agora baixa o vídeo."
+                },
+    "windows":  {
+                    "version":  "1.0.23",
+                    "files":  {
+                                  "x64":  {
+                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.23/NovaIDM-Setup-1.0.23.exe",
+                                              "sha256":  "d0336af9baa62b06914a6d020e8f49b23fd259e9316301561caf7956046dd4b0",
+                                              "size":  163615722
+                                          }
+                              },
+                    "notes":  "Conversor de imagem: JPG, PNG, WEBP, GIF, BMP, TIFF, ICO e AVIF."
                 }
 }
