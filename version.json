@@ -1,15 +1,4 @@
 {
-    "windows":  {
-                    "version":  "1.0.23",
-                    "files":  {
-                                  "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.23/NovaIDM-Setup-1.0.23.exe",
-                                              "sha256":  "d0336af9baa62b06914a6d020e8f49b23fd259e9316301561caf7956046dd4b0",
-                                              "size":  163615722
-                                          }
-                              },
-                    "notes":  "Conversor de imagem: JPG, PNG, WEBP, GIF, BMP, TIFF, ICO e AVIF."
-                },
     "android":  {
                     "version":  "0.4.24",
                     "versionCode":  28,
@@ -26,5 +15,16 @@
                                              }
                               },
                     "notes":  "Conversor de imagem: JPG, PNG, WEBP, GIF, BMP, TIFF, ICO e AVIF."
+                },
+    "windows":  {
+                    "version":  "1.0.24",
+                    "files":  {
+                                  "x64":  {
+                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.24/NovaIDM-Setup-1.0.24.exe",
+                                              "sha256":  "7562ddb862866d422a50984e0db59530330a0f91dedb79aef7de7e29d4f4eea5",
+                                              "size":  163617608
+                                          }
+                              },
+                    "notes":  "O botão Baixar vídeo da extensão não fecha mais o player do site ao ser clicado. Extensão 0.5.7: depois de instalar, recarregue a extensão em chrome://extensions."
                 }
 }
