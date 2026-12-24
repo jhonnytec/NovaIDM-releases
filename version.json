@@ -17,14 +17,14 @@
                     "notes":  "Link do site da família Nova no Sobre."
                 },
     "windows":  {
-                    "version":  "1.0.29",
+                    "version":  "1.0.30",
                     "files":  {
                                   "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.29/NovaIDM-Setup-1.0.29.exe",
-                                              "sha256":  "3fc0366caf9961b468895bbbc5596e620adac9c6b23f0f2272aba1e802e4348f",
-                                              "size":  163622783
+                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.30/NovaIDM-Setup-1.0.30.exe",
+                                              "sha256":  "11b3b20129aee5a89c5d0ea24cdd0fd0fccf22d51c0ab636ea3bc0750e74ffff",
+                                              "size":  163621026
                                           }
                               },
-                    "notes":  "Correção: imagens do Vecteezy davam erro 403. Agora o NovaIDM tenta de novo numa conexão nova. Quem já tem o download com erro, use Retomar."
+                    "notes":  "O botão \u0027Baixar imagem\u0027 agora aparece em sites como o PNGTree. Recarregue a extensão no Chrome (0.5.11)."
                 }
 }
