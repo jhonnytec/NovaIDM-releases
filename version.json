@@ -17,14 +17,14 @@
                     "notes":  "Link do site da família Nova no Sobre."
                 },
     "windows":  {
-                    "version":  "1.0.28",
+                    "version":  "1.0.29",
                     "files":  {
                                   "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.28/NovaIDM-Setup-1.0.28.exe",
-                                              "sha256":  "b50bfa98385496e3a41e6de7e2a156f852b5b38b967bdc3d932be80a2513c74f",
-                                              "size":  163620388
+                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.29/NovaIDM-Setup-1.0.29.exe",
+                                              "sha256":  "3fc0366caf9961b468895bbbc5596e620adac9c6b23f0f2272aba1e802e4348f",
+                                              "size":  163622783
                                           }
                               },
-                    "notes":  "Correção: a imagem transparente baixada pelo botão do site (PNGWing, PNGEgg) agora vai mesmo para o NovaIDM. Recarregue a extensão no Chrome (0.5.10)."
+                    "notes":  "Correção: imagens do Vecteezy davam erro 403. Agora o NovaIDM tenta de novo numa conexão nova. Quem já tem o download com erro, use Retomar."
                 }
 }
