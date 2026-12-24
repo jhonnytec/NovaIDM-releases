@@ -17,14 +17,14 @@
                     "notes":  "Link do site da família Nova no Sobre."
                 },
     "windows":  {
-                    "version":  "1.0.30",
+                    "version":  "1.0.31",
                     "files":  {
                                   "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.30/NovaIDM-Setup-1.0.30.exe",
-                                              "sha256":  "11b3b20129aee5a89c5d0ea24cdd0fd0fccf22d51c0ab636ea3bc0750e74ffff",
-                                              "size":  163621026
+                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.31/NovaIDM-Setup-1.0.31.exe",
+                                              "sha256":  "db1d3e9ebdabd52b4f4627ed7bbee7b57da2b467450869255485796f8ada7ae1",
+                                              "size":  163624886
                                           }
                               },
-                    "notes":  "O botão \u0027Baixar imagem\u0027 agora aparece em sites como o PNGTree. Recarregue a extensão no Chrome (0.5.11)."
+                    "notes":  "PNGTree: o botão \u0027Baixar imagem\u0027 pega a versão transparente, sem o fundo cinza. Recarregue a extensão no Chrome (0.5.12)."
                 }
 }
