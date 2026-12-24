@@ -17,14 +17,14 @@
                     "notes":  "Link do site da família Nova no Sobre."
                 },
     "windows":  {
-                    "version":  "1.0.27",
+                    "version":  "1.0.28",
                     "files":  {
                                   "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.27/NovaIDM-Setup-1.0.27.exe",
-                                              "sha256":  "78abb0ce7066479fb961bc478410a37b7061c75022b240ae74f07885673fc820",
-                                              "size":  163623839
+                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.28/NovaIDM-Setup-1.0.28.exe",
+                                              "sha256":  "b50bfa98385496e3a41e6de7e2a156f852b5b38b967bdc3d932be80a2513c74f",
+                                              "size":  163620388
                                           }
                               },
-                    "notes":  "Imagem transparente de sites como PNGWing e PNGEgg: depois do download do site, ela vem para o NovaIDM, na pasta Imagens. Botão da extensão dá para arrastar e some nas telas de \u0027não sou robô\u0027. Recarregue a extensão no Chrome (0.5.9)."
+                    "notes":  "Correção: a imagem transparente baixada pelo botão do site (PNGWing, PNGEgg) agora vai mesmo para o NovaIDM. Recarregue a extensão no Chrome (0.5.10)."
                 }
 }
