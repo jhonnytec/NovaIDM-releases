@@ -1,15 +1,4 @@
 {
-    "windows":  {
-                    "version":  "1.0.25",
-                    "files":  {
-                                  "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.25/NovaIDM-Setup-1.0.25.exe",
-                                              "sha256":  "3359c5d9d1fda47bd34e3eebf4e5e9ef7fafd87041b56600ed7a3c1ef044e566",
-                                              "size":  163612576
-                                          }
-                              },
-                    "notes":  "YouTube: passa pelo pedido de \u0027confirmar que não é um robô\u0027 usando também o player incorporado do YouTube."
-                },
     "android":  {
                     "version":  "0.4.25",
                     "versionCode":  29,
@@ -26,5 +15,16 @@
                                              }
                               },
                     "notes":  "YouTube: passa pelo pedido de \u0027confirmar que não é um robô\u0027 usando também o player incorporado do YouTube."
+                },
+    "windows":  {
+                    "version":  "1.0.26",
+                    "files":  {
+                                  "x64":  {
+                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.26/NovaIDM-Setup-1.0.26.exe",
+                                              "sha256":  "ec525c8be097389f544e99dd8963132738c9fb44a517e6bff1b0ba16958b5bb5",
+                                              "size":  163634432
+                                          }
+                              },
+                    "notes":  "Botão \u0027Baixar imagem\u0027 na extensão (0.5.8) com Original, JPG ou PNG, e link do site da família Nova no Sobre. Depois de instalar, recarregue a extensão em chrome://extensions."
                 }
 }
