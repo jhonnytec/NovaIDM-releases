@@ -1,15 +1,4 @@
 {
-    "windows":  {
-                    "version":  "1.0.26",
-                    "files":  {
-                                  "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.26/NovaIDM-Setup-1.0.26.exe",
-                                              "sha256":  "ec525c8be097389f544e99dd8963132738c9fb44a517e6bff1b0ba16958b5bb5",
-                                              "size":  163634432
-                                          }
-                              },
-                    "notes":  "Botão \u0027Baixar imagem\u0027 na extensão (0.5.8) com Original, JPG ou PNG, e link do site da família Nova no Sobre. Depois de instalar, recarregue a extensão em chrome://extensions."
-                },
     "android":  {
                     "version":  "0.4.26",
                     "versionCode":  30,
@@ -26,5 +15,16 @@
                                              }
                               },
                     "notes":  "Link do site da família Nova no Sobre."
+                },
+    "windows":  {
+                    "version":  "1.0.27",
+                    "files":  {
+                                  "x64":  {
+                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.27/NovaIDM-Setup-1.0.27.exe",
+                                              "sha256":  "78abb0ce7066479fb961bc478410a37b7061c75022b240ae74f07885673fc820",
+                                              "size":  163623839
+                                          }
+                              },
+                    "notes":  "Imagem transparente de sites como PNGWing e PNGEgg: depois do download do site, ela vem para o NovaIDM, na pasta Imagens. Botão da extensão dá para arrastar e some nas telas de \u0027não sou robô\u0027. Recarregue a extensão no Chrome (0.5.9)."
                 }
 }
