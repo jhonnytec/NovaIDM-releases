@@ -17,14 +17,14 @@
                     "notes":  "Conversor de imagem: JPG, PNG, WEBP, GIF, BMP, TIFF, ICO e AVIF."
                 },
     "windows":  {
-                    "version":  "1.0.24",
+                    "version":  "1.0.25",
                     "files":  {
                                   "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.24/NovaIDM-Setup-1.0.24.exe",
-                                              "sha256":  "7562ddb862866d422a50984e0db59530330a0f91dedb79aef7de7e29d4f4eea5",
-                                              "size":  163617608
+                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.25/NovaIDM-Setup-1.0.25.exe",
+                                              "sha256":  "3359c5d9d1fda47bd34e3eebf4e5e9ef7fafd87041b56600ed7a3c1ef044e566",
+                                              "size":  163612576
                                           }
                               },
-                    "notes":  "O botão Baixar vídeo da extensão não fecha mais o player do site ao ser clicado. Extensão 0.5.7: depois de instalar, recarregue a extensão em chrome://extensions."
+                    "notes":  "YouTube: passa pelo pedido de \u0027confirmar que não é um robô\u0027 usando também o player incorporado do YouTube."
                 }
 }
