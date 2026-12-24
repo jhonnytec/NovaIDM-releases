@@ -1,21 +1,4 @@
 {
-    "android":  {
-                    "version":  "0.4.25",
-                    "versionCode":  29,
-                    "files":  {
-                                  "arm64":  {
-                                                "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.25/NovaIDM-0.4.25-A.apk",
-                                                "sha256":  "69b596b1968bdd0498421ba7105a28ddf7a2f2a584332e6727ddd0c7f319dcc0",
-                                                "size":  85449126
-                                            },
-                                  "x86_64":  {
-                                                 "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.25/NovaIDM-0.4.25-B.apk",
-                                                 "sha256":  "50270b51f7a5e1e0b326c02b525908a387972b9bef860df7edd56c2cb67d95da",
-                                                 "size":  90269707
-                                             }
-                              },
-                    "notes":  "YouTube: passa pelo pedido de \u0027confirmar que não é um robô\u0027 usando também o player incorporado do YouTube."
-                },
     "windows":  {
                     "version":  "1.0.26",
                     "files":  {
@@ -26,5 +9,22 @@
                                           }
                               },
                     "notes":  "Botão \u0027Baixar imagem\u0027 na extensão (0.5.8) com Original, JPG ou PNG, e link do site da família Nova no Sobre. Depois de instalar, recarregue a extensão em chrome://extensions."
+                },
+    "android":  {
+                    "version":  "0.4.26",
+                    "versionCode":  30,
+                    "files":  {
+                                  "arm64":  {
+                                                "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.26/NovaIDM-0.4.26-A.apk",
+                                                "sha256":  "2c908369c4ecd45515d4144ba587002490d1a653428bb1f72cf136311fd926ca",
+                                                "size":  85457318
+                                            },
+                                  "x86_64":  {
+                                                 "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.26/NovaIDM-0.4.26-B.apk",
+                                                 "sha256":  "439a97971692391c3f6cf6a92face58c62a66667ce8dcb28b5273a9f2f8e6acd",
+                                                 "size":  90277899
+                                             }
+                              },
+                    "notes":  "Link do site da família Nova no Sobre."
                 }
 }
