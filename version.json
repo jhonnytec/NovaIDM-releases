@@ -1,21 +1,4 @@
 {
-    "android":  {
-                    "version":  "0.4.28",
-                    "versionCode":  32,
-                    "files":  {
-                                  "arm64":  {
-                                                "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.28/NovaIDM-0.4.28-A.apk",
-                                                "sha256":  "567cfc858a3be06401eb0e5b5aa97cd8e61fac6d0736f9bbaa486c063b96cd04",
-                                                "size":  85485990
-                                            },
-                                  "x86_64":  {
-                                                 "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.28/NovaIDM-0.4.28-B.apk",
-                                                 "sha256":  "c43d4c5e713659d1541cb0e3ec8eb944980cda560f5b3099ef110ddf8255f6dc",
-                                                 "size":  90310667
-                                             }
-                              },
-                    "notes":  "Miniaturas na aba Imagens e opção Compartilhar no menu do item."
-                },
     "windows":  {
                     "version":  "1.0.34",
                     "files":  {
@@ -26,5 +9,22 @@
                                           }
                               },
                     "notes":  "Vídeos, Imagens e GIFs em ícones grandes, como no Explorador (botão para voltar à lista)."
+                },
+    "android":  {
+                    "version":  "0.4.29",
+                    "versionCode":  33,
+                    "files":  {
+                                  "arm64":  {
+                                                "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.29/NovaIDM-0.4.29-A.apk",
+                                                "sha256":  "6ad5048e30ce8f563cb8f4f5fa55b8a0b05066895b3297aa98d998197695323f",
+                                                "size":  85498278
+                                            },
+                                  "x86_64":  {
+                                                 "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.29/NovaIDM-0.4.29-B.apk",
+                                                 "sha256":  "f5369b010bc28e25cc97b1e53e87e0257f3675ca01577f41f7836fbc942bbf05",
+                                                 "size":  90327051
+                                             }
+                              },
+                    "notes":  "Imagens e GIFs também viram galeria com miniaturas."
                 }
 }
