@@ -1,15 +1,4 @@
 {
-    "windows":  {
-                    "version":  "1.0.33",
-                    "files":  {
-                                  "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.33/NovaIDM-Setup-1.0.33.exe",
-                                              "sha256":  "b532f1effce31c32ee97c9a8373e8ce0d1a9b4807049eb93e0356cf560ac95ff",
-                                              "size":  167286693
-                                          }
-                              },
-                    "notes":  "Miniaturas nas abas Vídeos e Imagens e opção Compartilhar no menu do item (WhatsApp e outros)."
-                },
     "android":  {
                     "version":  "0.4.28",
                     "versionCode":  32,
@@ -26,5 +15,16 @@
                                              }
                               },
                     "notes":  "Miniaturas na aba Imagens e opção Compartilhar no menu do item."
+                },
+    "windows":  {
+                    "version":  "1.0.34",
+                    "files":  {
+                                  "x64":  {
+                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.34/NovaIDM-Setup-1.0.34.exe",
+                                              "sha256":  "0dbf67b210c7693d5e562a832e585320c59993043ad5a96dbb53be674448a3ce",
+                                              "size":  167286696
+                                          }
+                              },
+                    "notes":  "Vídeos, Imagens e GIFs em ícones grandes, como no Explorador (botão para voltar à lista)."
                 }
 }
