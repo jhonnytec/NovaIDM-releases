@@ -1,15 +1,4 @@
 {
-    "windows":  {
-                    "version":  "1.0.32",
-                    "files":  {
-                                  "x64":  {
-                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.32/NovaIDM-Setup-1.0.32.exe",
-                                              "sha256":  "0a926d1818b64d5f4bc1a632a40de0113ff44fec79cb4b4fd1c99d33703534e4",
-                                              "size":  163621112
-                                          }
-                              },
-                    "notes":  "Imagem compartilhada pelo Google Imagens (Compartilhar na prévia) agora baixa a imagem original do site, em vez de falhar."
-                },
     "android":  {
                     "version":  "0.4.27",
                     "versionCode":  31,
@@ -26,5 +15,16 @@
                                              }
                               },
                     "notes":  "Imagem compartilhada pelo Google Imagens (Compartilhar na prévia) agora baixa a imagem original do site, em vez de falhar."
+                },
+    "windows":  {
+                    "version":  "1.0.33",
+                    "files":  {
+                                  "x64":  {
+                                              "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/windows-1.0.33/NovaIDM-Setup-1.0.33.exe",
+                                              "sha256":  "b532f1effce31c32ee97c9a8373e8ce0d1a9b4807049eb93e0356cf560ac95ff",
+                                              "size":  167286693
+                                          }
+                              },
+                    "notes":  "Miniaturas nas abas Vídeos e Imagens e opção Compartilhar no menu do item (WhatsApp e outros)."
                 }
 }
