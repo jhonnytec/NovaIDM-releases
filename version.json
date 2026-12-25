@@ -1,21 +1,4 @@
 {
-    "android":  {
-                    "version":  "0.4.27",
-                    "versionCode":  31,
-                    "files":  {
-                                  "arm64":  {
-                                                "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.27/NovaIDM-0.4.27-A.apk",
-                                                "sha256":  "78d3590339104667306faf0791640f4496bcfdae0d627db8965b1aa10d86f3f4",
-                                                "size":  85461414
-                                            },
-                                  "x86_64":  {
-                                                 "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.27/NovaIDM-0.4.27-B.apk",
-                                                 "sha256":  "3694b5bdaa01243e66f5297d36650d3581433c1f0c339ff26e18634eef990819",
-                                                 "size":  90286091
-                                             }
-                              },
-                    "notes":  "Imagem compartilhada pelo Google Imagens (Compartilhar na prévia) agora baixa a imagem original do site, em vez de falhar."
-                },
     "windows":  {
                     "version":  "1.0.33",
                     "files":  {
@@ -26,5 +9,22 @@
                                           }
                               },
                     "notes":  "Miniaturas nas abas Vídeos e Imagens e opção Compartilhar no menu do item (WhatsApp e outros)."
+                },
+    "android":  {
+                    "version":  "0.4.28",
+                    "versionCode":  32,
+                    "files":  {
+                                  "arm64":  {
+                                                "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.28/NovaIDM-0.4.28-A.apk",
+                                                "sha256":  "567cfc858a3be06401eb0e5b5aa97cd8e61fac6d0736f9bbaa486c063b96cd04",
+                                                "size":  85485990
+                                            },
+                                  "x86_64":  {
+                                                 "url":  "https://github.com/jhonnytec/NovaIDM-releases/releases/download/android-0.4.28/NovaIDM-0.4.28-B.apk",
+                                                 "sha256":  "c43d4c5e713659d1541cb0e3ec8eb944980cda560f5b3099ef110ddf8255f6dc",
+                                                 "size":  90310667
+                                             }
+                              },
+                    "notes":  "Miniaturas na aba Imagens e opção Compartilhar no menu do item."
                 }
 }
